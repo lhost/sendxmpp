@@ -8,6 +8,13 @@ On Debian:
 
     sudo apt-get install libconfig-yaml-perl libnet-xmpp-perl libanyevent-xmpp-perl
 
+On openSUSE:
+
+    sudo zypper install perl-Net-XMPP
+
+Config::YAML and AnyEvent::XMPP, used by sendxmpp2, are not in the
+openSUSE repositories; install them with cpan(1).
+
 Installation from Git repository:
 ---------------------------------
 
